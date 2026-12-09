@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Отступ по краям экрана (телефон, вертикально) -->
+    <dimen name="screen_padding">16dp</dimen>
+    <!-- -1px это то же самое, что match_parent: на телефоне кнопка во всю ширину -->
+    <dimen name="button_width">-1px</dimen>
+</resources>

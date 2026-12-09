@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Booook</string>
+
+    <!-- Нижнее меню -->
+    <string name="nav_home">Главная</string>
+    <string name="nav_shelf">Полка</string>
+    <string name="nav_add">Добавить</string>
+    <string name="nav_settings">Настройки</string>
+    <string name="nav_about">О нас</string>
+
+    <!-- Главная -->
+    <string name="home_greeting">Привет, Виктория</string>
+    <string name="home_subtitle">Что будем читать сегодня?</string>
+    <string name="home_reading_now">Читаю сейчас</string>
+    <string name="home_banner_title">Добавь новую книгу</string>
+    <string name="home_banner_text">Запиши, что хочешь прочитать, и отмечай прогресс.</string>
+    <string name="home_banner_button">Добавить</string>
+    <string name="home_read_title">Прочитано в этом году</string>
+    <string name="home_read_count">%1$d из %2$d книг на полке</string>
+
+    <!-- Полка -->
+    <string name="shelf_title">Моя полка</string>
+    <string name="shelf_favorites">Избранное</string>
+    <string name="shelf_search_hint">Поиск по названию или автору</string>
+    <string name="filter_all">Все</string>
+    <string name="status_want">Хочу</string>
+    <string name="status_reading">Читаю</string>
+    <string name="status_read">Прочитана</string>
+    <string name="shelf_empty">Книг пока нет. Добавь первую!</string>
+
+    <!-- Добавить или изменить книгу -->
+    <string name="edit_title_new">Новая книга</string>
+    <string name="edit_title_change">Изменить книгу</string>
+    <string name="cancel">Отмена</string>
+    <string name="field_title">Название</string>
+    <string name="field_author">Автор</string>
+    <string name="field_genre">Жанр</string>
+    <string name="field_rating">Оценка</string>
+    <string name="field_note">Заметка</string>
+    <string name="field_note_hint">Что запомнилось…</string>
+    <string name="save">Сохранить</string>
+
+    <!-- Карточка книги -->
+    <string name="book_title">Книга</string>
+    <string name="book_my_note">Моя заметка</string>
+    <string name="book_added">Добавлена</string>
+    <string name="edit">Изменить</string>
+    <string name="delete">Удалить</string>
+
+    <!-- Диалог удаления -->
+    <string name="dialog_delete_title">Удалить книгу?</string>
+    <string name="dialog_delete_message">Книга будет убрана с твоей полки.</string>
+    <string name="yes">Да</string>
+    <string name="no">Нет</string>
+
+    <!-- Настройки -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_reminders">Напоминания о чтении</string>
+    <string name="settings_reminders_hint">Уведомление в строке состояния</string>
+    <string name="settings_covers">Показывать обложки</string>
+    <string name="settings_show_notification">Показать уведомление</string>
+
+    <!-- Уведомление -->
+    <string name="channel_name">Напоминания о чтении</string>
+    <string name="channel_description">Напоминания о том, что пора почитать</string>
+    <string name="notification_title">Booook</string>
+    <string name="notification_text">Пора почитать! Твоя полка ждёт.</string>
+
+    <!-- О приложении -->
+    <string name="about_title">О приложении</string>
+    <string name="about_version">Версия 1.0</string>
+    <string name="about_what">Что это</string>
+    <string name="about_text">Личная книжная полка: записывай книги, ставь оценки и отмечай, что уже прочитано.</string>
+    <string name="about_books">Книг на полке</string>
+    <string name="about_read">Прочитано</string>
+    <string name="about_reading">Читаю сейчас</string>
+    <string name="about_genres">Жанров</string>
+
+    <!-- Сообщения (Toast) -->
+    <string name="toast_saved">Книга сохранена</string>
+    <string name="toast_deleted">Книга удалена</string>
+    <string name="toast_fill">Введите название и автора</string>
+    <string name="toast_permission_denied">Уведомления отключены</string>
+
+    <!-- Описания для доступности -->
+    <string name="cd_back">Назад</string>
+    <string name="cd_notifications">Уведомления</string>
+    <string name="cd_favorite">В избранное</string>
+    <string name="cd_filter">Фильтр</string>
+</resources>

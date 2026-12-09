@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Booook</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_shelf">Shelf</string>
+    <string name="nav_add">Add</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_about">About</string>
+
+    <!-- Home -->
+    <string name="home_greeting">Hello, Viktoria</string>
+    <string name="home_subtitle">What shall we read today?</string>
+    <string name="home_reading_now">Reading now</string>
+    <string name="home_banner_title">Add a new book</string>
+    <string name="home_banner_text">Write down what you want to read and track your progress.</string>
+    <string name="home_banner_button">Add</string>
+    <string name="home_read_title">Read this year</string>
+    <string name="home_read_count">%1$d of %2$d books on the shelf</string>
+
+    <!-- Shelf -->
+    <string name="shelf_title">My shelf</string>
+    <string name="shelf_favorites">Favorites</string>
+    <string name="shelf_search_hint">Search by title or author</string>
+    <string name="filter_all">All</string>
+    <string name="status_want">Want</string>
+    <string name="status_reading">Reading</string>
+    <string name="status_read">Finished</string>
+    <string name="shelf_empty">No books yet. Add the first one!</string>
+
+    <!-- Add or edit a book -->
+    <string name="edit_title_new">New book</string>
+    <string name="edit_title_change">Edit book</string>
+    <string name="cancel">Cancel</string>
+    <string name="field_title">Title</string>
+    <string name="field_author">Author</string>
+    <string name="field_genre">Genre</string>
+    <string name="field_rating">Rating</string>
+    <string name="field_note">Note</string>
+    <string name="field_note_hint">What do you remember…</string>
+    <string name="save">Save</string>
+
+    <!-- Book card -->
+    <string name="book_title">Book</string>
+    <string name="book_my_note">My note</string>
+    <string name="book_added">Added</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+
+    <!-- Delete dialog -->
+    <string name="dialog_delete_title">Delete the book?</string>
+    <string name="dialog_delete_message">The book will be removed from your shelf.</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_reminders">Reading reminders</string>
+    <string name="settings_reminders_hint">Status bar notification</string>
+    <string name="settings_covers">Show covers</string>
+    <string name="settings_show_notification">Show notification</string>
+
+    <!-- Notification -->
+    <string name="channel_name">Reading reminders</string>
+    <string name="channel_description">Reminders to read your books</string>
+    <string name="notification_title">Booook</string>
+    <string name="notification_text">Time to read! Your shelf is waiting.</string>
+
+    <!-- About -->
+    <string name="about_title">About</string>
+    <string name="about_version">Version 1.0</string>
+    <string name="about_what">What is this</string>
+    <string name="about_text">A personal bookshelf: add books, rate them and mark what you have already read.</string>
+    <string name="about_books">Books on the shelf</string>
+    <string name="about_read">Finished</string>
+    <string name="about_reading">Reading now</string>
+    <string name="about_genres">Genres</string>
+
+    <!-- Messages (Toast) -->
+    <string name="toast_saved">Book saved</string>
+    <string name="toast_deleted">Book deleted</string>
+    <string name="toast_fill">Enter the title and the author</string>
+    <string name="toast_permission_denied">Notifications are turned off</string>
+
+    <!-- Descriptions for accessibility -->
+    <string name="cd_back">Back</string>
+    <string name="cd_notifications">Notifications</string>
+    <string name="cd_favorite">Favorite</string>
+    <string name="cd_filter">Filter</string>
+</resources>
